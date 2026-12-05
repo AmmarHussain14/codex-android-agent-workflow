@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+*.jks
+*.keystore
+local.properties
+docs/ai/context-index.jsonl
